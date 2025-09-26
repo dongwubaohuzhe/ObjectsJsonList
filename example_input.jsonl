@@ -1,0 +1,3 @@
+{"id": 1, "source": "dataset1", "objects": [{"name": "apple", "type": "fruit", "color": "red"}, {"name": "banana", "type": "fruit", "color": "yellow"}]}
+{"id": 2, "source": "dataset2", "objects": [{"name": "car", "type": "vehicle", "brand": "toyota"}, {"name": "bike", "type": "vehicle", "brand": "honda"}]}
+{"id": 3, "source": "dataset3", "objects": [{"name": "book", "type": "literature", "author": "jane doe"}, {"name": "pen", "type": "stationery", "color": "blue"}, {"name": "notebook", "type": "stationery", "pages": 100}]}

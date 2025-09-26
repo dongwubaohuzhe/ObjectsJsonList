@@ -1,0 +1,11 @@
+# No external dependencies required for this project
+# The script uses only Python standard library modules:
+# - json
+# - argparse
+# - sys
+# - typing
+
+# If you want to add additional features in the future, you might consider:
+# - jsonschema>=4.0.0  # For JSON validation
+# - click>=8.0.0       # Alternative CLI framework
+# - rich>=13.0.0       # For better terminal output formatting
